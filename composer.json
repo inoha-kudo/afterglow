@@ -1,0 +1,23 @@
+{
+    "name": "miraiportal/afterglow",
+    "description": "DoltLite on Laravel Storage.",
+    "license": "MIT",
+    "require": {
+        "php": "^8.6",
+        "dolthub/doltlite-php": "^0.51.19",
+        "illuminate/contracts": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Afterglow\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Afterglow\\AfterglowServiceProvider"
+            ]
+        }
+    }
+}
