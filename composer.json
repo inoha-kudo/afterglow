@@ -4,7 +4,7 @@
     "license": "MIT",
     "require": {
         "php": "^8.5",
-        "dolthub/doltlite-php": "^0.51.18",
+        "dolthub/doltlite-php": "^0.51.19",
         "illuminate/contracts": "^13.0",
         "illuminate/support": "^13.0"
     },
